@@ -1,0 +1,21 @@
+{
+    "name":  "EDD-I Orai Dashboard",
+    "short_name":  "EDD-I Orai",
+    "start_url":  "./",
+    "scope":  "./",
+    "display":  "standalone",
+    "background_color":  "#f4f3f0",
+    "theme_color":  "#3730a3",
+    "icons":  [
+                  {
+                      "type":  "image/png",
+                      "sizes":  "192x192",
+                      "src":  "icon-192.png"
+                  },
+                  {
+                      "type":  "image/png",
+                      "sizes":  "512x512",
+                      "src":  "icon-512.png"
+                  }
+              ]
+}

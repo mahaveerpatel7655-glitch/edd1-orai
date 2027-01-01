@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "keySalt": "LPo0MGX0TeUPEqtBdEc00Q==",
+ "iter": 200000,
+ "check": "a76d1fc25f4662b4",
+ "fe": {
+  "owner": "mahaveerpatel7655-glitch",
+  "repo": "edd1-orai",
+  "branch": "field-entries",
+  "tok": "RURERU5DMQDeiCVafxnpLP/HWN3vfC3PLo1YuerQ6Da3cjHrrN20Zy/oK3j9zr82EXIDlEMIv+05aLMoveDOst4R+h3lyI7rhXZqnz15CzfR8SRVLJbXcaPnaU1bbU64NUi8eB1nE68v53NriK/KjImrkP/hUsAeUQV4mY4tynIJLBdYvUkZCC71u8WpstwiLszbYaRuIok="
+ },
+ "base": {
+  "file": "base.enc",
+  "id": "mycjl5fx",
+  "report": "01-Jan-2027",
+  "reportInt": 20270101,
+  "masterYm": 202512,
+  "pmYm": 202611,
+  "consumers": 177578,
+  "size": 22183128,
+  "upd": "2027-01-01T05:13:13.357Z",
+  "sig": "20270101|20261231|131035|6087|40964|93728963",
+  "publishedAt": "2027-01-01T05:18:23.194Z"
+ },
+ "updatedAt": "2027-01-01T05:18:23.194Z",
+ "ur": {
+  "2e36768d32a5af4eb52128cd": {
+   "r": "admin",
+   "d": "*,+upd",
+   "n": "mahaveer"
+  }
+ },
+ "uk": {
+  "2e36768d32a5af4eb52128cd": {
+   "s": "CbpBMCCFOm3AfG3KMigDUw==",
+   "i": 600000,
+   "w": "24Ork1v7GI7GM4WKf/1S6WT19ZXFJeKHcLP/dtz1YPRJbq4171Hwzq4BXQ7Iiw=="
+  }
+ }
+}
